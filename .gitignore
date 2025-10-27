@@ -1,0 +1,4 @@
+*.pyc
+venv/
+.env
+mi-llave-ec2.pem
